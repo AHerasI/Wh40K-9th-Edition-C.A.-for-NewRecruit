@@ -2088,7 +2088,7 @@ Each time an attack is made with this weapon, invulnerable saving throws cannot 
             <cost name="RP" typeId="ed03-25cc-2681-bdce" value="0"/>
           </costs>
           <profiles>
-            <profile name="Thermal spear" id="b900-2780-46e0-c5d7" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
+            <profile name="{F} Thermal spear" id="b900-2780-46e0-c5d7" hidden="false" typeId="d5f97c0b-9fc9-478d-aa34-a7c414d3ea48" typeName="Weapon">
               <characteristics>
                 <characteristic name="Range" typeId="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464">30</characteristic>
                 <characteristic name="Type" typeId="077c342f-d7b9-45c6-b8af-88e97cafd3a2">Heavy 2</characteristic>
@@ -2104,46 +2104,6 @@ Each time an attack is made with this weapon, invulnerable saving throws cannot 
                   </conditions>
                   <modifiers>
                     <modifier field="6fa97fa8-ea74-4a27-a0fb-bc4e5f367464" type="set" value="36"/>
-                  </modifiers>
-                </modifierGroup>
-                <modifierGroup type="and">
-                  <comment>Weapon tag</comment>
-                  <modifiers>
-                    <modifier field="name" join=" " type="prepend" value="{H}">
-                      <conditions>
-                        <condition childId="59a9-afa0-7ef5-f014" childName="[H] Fixed-mount" field="selections" includeChildSelections="true" scope="ancestor" shared="true" type="instanceOf" value="1"/>
-                      </conditions>
-                    </modifier>
-                    <modifier field="name" join=" " type="prepend" value="{F}">
-                      <conditions>
-                        <condition childId="6018-2ce0-fcc7-6ed7" childName="[F] Front facing" field="selections" includeChildSelections="true" scope="ancestor" shared="true" type="instanceOf" value="1"/>
-                      </conditions>
-                    </modifier>
-                    <modifier field="name" join=" " type="prepend" value="{S}">
-                      <conditions>
-                        <condition childId="a257-2b11-c606-59b5" childName="[S] Side facing" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
-                      </conditions>
-                    </modifier>
-                    <modifier field="name" join=" " type="prepend" value="{L}">
-                      <conditions>
-                        <condition childId="ceeb-83af-6f77-8baa" childName="[L] Limited angle Side facing" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
-                      </conditions>
-                    </modifier>
-                    <modifier field="name" join=" " type="prepend" value="{R}">
-                      <conditions>
-                        <condition childId="e8e6-4c0a-d894-5f97" childName="[R] Rear facing" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
-                      </conditions>
-                    </modifier>
-                    <modifier field="name" join=" " type="prepend" value="{T}">
-                      <conditions>
-                        <condition childId="f28c-7e4e-75e1-2474" childName="[T] Turret-mount" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
-                      </conditions>
-                    </modifier>
-                    <modifier field="name" join=" " type="prepend" value="{C}">
-                      <conditions>
-                        <condition childId="5a5f-3ed0-79c5-df43" childName="[C] Turreted Coaxial-mount" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
-                      </conditions>
-                    </modifier>
                   </modifiers>
                 </modifierGroup>
               </modifierGroups>
@@ -4043,7 +4003,7 @@ If a model already has this ability, each remaining wound of that model counts a
             <entryLink name="Crushing bulk" id="7513-e792-6f0c-9bec" collective="false" hidden="false" import="true" targetId="502f-45c2-6fd1-443b" type="selectionEntry"/>
             <entryLink name="Thermal spear" id="3fff-8fd0-e19e-54ca" collective="false" hidden="false" import="true" targetId="9fdb-82de-d7ff-51ea" type="selectionEntry">
               <categoryLinks>
-                <categoryLink name="{L} Limited angle Side facing" id="0dd5-e766-03b1-2643" hidden="false" primary="false" targetId="ceeb-83af-6f77-8baa"/>
+                <categoryLink name="{F} Front facing" id="6117-7150-d7cf-e07d" hidden="false" primary="false" targetId="6018-2ce0-fcc7-6ed7"/>
               </categoryLinks>
               <constraints>
                 <constraint id="fd9d-90b2-9a2b-46eb" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
