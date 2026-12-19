@@ -24163,7 +24163,7 @@ Each JUMP PACK, GRAVIS or TERMINATOR model takes the space of two other models a
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Impulsor Hover transport" id="f429-dc93-448c-5be0" collective="false" hidden="true" import="true" type="model">
+    <selectionEntry name="Impulsor Hover APC" id="f429-dc93-448c-5be0" collective="false" hidden="true" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Vehicle" id="c2c7-6001-75ed-c237" hidden="false" primary="false" targetId="c8fd-783f-3230-493e"/>
         <categoryLink name="Transport" id="42f1-1c84-5aac-1c41" hidden="false" primary="false" targetId="6cc4-1b62-8e8a-05cd"/>
@@ -24263,10 +24263,29 @@ Each JUMP PACK, GRAVIS or TERMINATOR model takes the space of two other models a
             <characteristic name="Save" typeId="c0df-df94-abd7-e8d3">3</characteristic>
           </characteristics>
         </profile>
-        <profile name="Impulsor" id="a672-2222-a4c3-2c2e" hidden="false" typeId="b3a8-0452-7436-44d1" typeName="Transport">
+        <profile name="Impulsor APC" id="a672-2222-a4c3-2c2e" hidden="false" typeId="b3a8-0452-7436-44d1" typeName="Transport">
           <characteristics>
-            <characteristic name="Capacity" typeId="15aa-1916-a38b-d223">This model has a transport capacity of 6 CHAPTER INFANTRY models. It cannot transport JUMP PACK, TERMINATOR, WULFEN, GRAVIS or CENTURION models.</characteristic>
+            <characteristic name="Capacity" typeId="15aa-1916-a38b-d223">This model has a transport capacity of 10 CHAPTER INFANTRY models. It cannot transport JUMP PACK, TERMINATOR, WULFEN, GRAVIS or CENTURION models.</characteristic>
           </characteristics>
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="4698-a3d6-a2e5-8d35" childName="Optional systems" field="selections" scope="f429-dc93-448c-5be0" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </profile>
+        <profile name="Impulsor IFV" id="d381-4fda-f929-f41d" hidden="false" typeId="b3a8-0452-7436-44d1" typeName="Transport">
+          <characteristics>
+            <characteristic name="Capacity" typeId="15aa-1916-a38b-d223">This model has a transport capacity of 10 CHAPTER INFANTRY models. It cannot transport JUMP PACK, TERMINATOR, WULFEN, GRAVIS or CENTURION models.</characteristic>
+          </characteristics>
+          <modifiers>
+            <modifier field="hidden" type="set" value="true">
+              <conditions>
+                <condition childId="4698-a3d6-a2e5-8d35" childName="Optional systems" field="selections" scope="f429-dc93-448c-5be0" shared="true" type="equalTo" value="0"/>
+              </conditions>
+            </modifier>
+          </modifiers>
         </profile>
       </profiles>
       <selectionEntryGroups>
