@@ -22037,7 +22037,7 @@ From that point onwards, each CHARACTER model is treated as a separate unit with
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Shas&apos;O Kais" id="2ef8-ce7f-baae-4306" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Shas&apos;O Kais" id="2ef8-ce7f-baae-4306" collective="false" hidden="true" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Fly" id="e581-2ba1-4cb0-7ec0" hidden="false" primary="false" targetId="3117-16d8-fcef-4f56"/>
         <categoryLink name="Battlesuit" id="b027-eff5-bbb1-96ec" hidden="false" primary="false" targetId="0caa-53ee-34da-cda1"/>
@@ -22113,6 +22113,11 @@ From that point onwards, each CHARACTER model is treated as a separate unit with
         <modifier field="e356-c769-5920-6e14" type="increment" value="1">
           <conditions>
             <condition childId="ef78-4dcc-3841-79c7" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="2ef8-ce7f-baae-4306" shared="true" type="atLeast" value="2"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="cd11-3986-f127-1a5b" childName="T&apos;au Sept" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="1"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -22262,7 +22267,7 @@ From that point onwards, each CHARACTER model is treated as a separate unit with
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry name="Shas&apos;O Shaserra" id="7225-e03b-ca23-d63b" collective="false" hidden="false" import="true" type="model">
+    <selectionEntry name="Shas&apos;O Shaserra" id="7225-e03b-ca23-d63b" collective="false" hidden="true" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Battlesuit" id="631d-771e-fd1b-27bd" hidden="false" primary="false" targetId="0caa-53ee-34da-cda1"/>
         <categoryLink name="Character" id="aa30-d36b-1b0d-2641" hidden="false" primary="false" targetId="ef18-746a-369f-43a4"/>
@@ -22321,6 +22326,13 @@ From that point onwards, each CHARACTER model is treated as a separate unit with
         <infoLink name="Death from Above" id="6575-b5ef-0329-f075" hidden="false" targetId="2a93-0488-0277-cb07" type="profile"/>
         <infoLink name="Infiltrator" id="5035-751a-2860-91c9" hidden="false" targetId="e5f0-f07d-da24-96b0" type="profile"/>
       </infoLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="cd11-3986-f127-1a5b" childName="T&apos;au Sept" field="selections" includeChildForces="true" includeChildSelections="true" percentValue="false" scope="force" shared="true" type="equalTo" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <profiles>
         <profile name="XV22 Stalker Battlesuit" id="17bb-e013-2e79-ad28" hidden="false" typeId="72c5eafc-75bf-4ed9-b425-78009f1efe82" typeName="Abilities">
           <characteristics>
